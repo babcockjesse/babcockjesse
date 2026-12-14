@@ -1,1 +1,1 @@
-![Jesse Babcock Banner](./banner.png)
+![Jesse Babcock Banner](./github_banner.jpeg)
